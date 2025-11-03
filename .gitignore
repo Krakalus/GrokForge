@@ -1,0 +1,14 @@
+# Secrets
+.env
+*.key
+*.pem
+
+# Data
+data.jsonl
+ranked_pairs.jsonl
+lora-disaster/
+disaster.gguf
+
+# Python
+__pycache__/
+*.pyc
